@@ -1,0 +1,31 @@
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.env/
+.venv/
+
+# Archivos de base de datos (subimos solo la principal)
+*.sqlite3
+!db.sqlite3
+
+# Archivos estáticos generados en producción
+/staticfiles/
+
+# Archivos de logs y temporales
+*.log
+*.tmp
+*.swp
+
+# Configuración de IDEs y editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db

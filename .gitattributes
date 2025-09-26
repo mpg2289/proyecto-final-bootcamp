@@ -1,0 +1,18 @@
+# Forzar detección del proyecto como Python
+*.py linguist-detectable=true
+*.html linguist-detectable=true
+*.css linguist-detectable=true
+*.js linguist-detectable=true
+
+# Ignorar archivos que no aportan a las estadísticas de lenguaje
+*.md linguist-documentation
+*.txt linguist-documentation
+*.png linguist-vendored
+*.jpg linguist-vendored
+*.jpeg linguist-vendored
+*.gif linguist-vendored
+*.ico linguist-vendored
+*.db linguist-vendored
+
+# Manejo de saltos de línea
+* text=auto
